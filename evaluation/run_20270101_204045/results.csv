@@ -1,0 +1,25 @@
+test_id,expected_language,detected_language,query,normalized_query,expected,raw,normalized,hybrid,retrieval_mode,retrieval_time
+T01,English,English,How should I organise my exam revision?,How should I organise my exam revision?,KB002,KB002 | KB009,KB002 | KB009,KB002,ONTOLOGY_FILTERED,0.02116050000768155
+T02,English,English,Where can I obtain financial assistance for my degree?,Where can I obtain financial assistance for my degree?,KB003,KB003 | KB008 | KB004,KB003 | KB008 | KB004,KB003,ONTOLOGY_FILTERED,0.018680666995351203
+T03,English,English,Who can help me prepare for an internship interview?,Who can help me prepare for an internship interview?,KB007,,,,ONTOLOGY_FILTERED,0.023332541997660883
+T04,English,English,Who should I contact about campus accommodation?,Who should I contact about campus accommodation?,KB005,KB005 | KB004 | KB006,KB005 | KB004 | KB006,KB005,ONTOLOGY_FILTERED,0.02146937500219792
+T05,English,English,Where should I check my university attendance regulations?,Where should I check my university attendance regulations?,KB009,KB009 | KB006 | KB005,KB009 | KB006 | KB005,KB009,ONTOLOGY_FILTERED,0.023691875001532026
+T06,Sinhala,Sinhala,විභාගයට පාඩම් කරන කාලසටහනක් හදාගන්නේ කොහොමද?,How do I create a study timetable for my exams?,KB002,,KB002 | KB009,KB002,ONTOLOGY_FILTERED,1.2798153339972487
+T07,Sinhala,Sinhala,මහපොළ ශිෂ්‍යත්වය ගැන තොරතුරු ලබාගන්නේ කොහොමද?,How do I get information about university scholarships?,KB003,,KB003 | KB005 | KB006,KB003,ONTOLOGY_FILTERED,1.1548637920059264
+T08,Sinhala,Sinhala,නවක වදය ගැන පැමිණිලි කරන්නේ කොහොමද?,I need to know how to make a complaint about new regulations.,KB006,,KB006,KB006,ONTOLOGY_FILTERED,1.257521583000198
+T09,Sinhala,Sinhala,විශ්වවිද්‍යාලයට හුරු වෙන්න මට අමාරුයි. උපදෙස් අවශ්‍යයි.,I find it difficult to get used to university. I need advice.,KB004,,KB004,KB004,SEMANTIC_FALLBACK,1.29326091700932
+T10,Sinhala,Sinhala,මට දිගටම මානසික පීඩනයක් දැනෙනවා. උපදෙස් ලබාගන්නේ කොහොමද?,I am feeling constantly stressed and anxious. How can I get support?,KB004 | KB008,,KB008 | KB004,KB008 | KB004,ONTOLOGY_FILTERED,1.363692416009144
+T11,Tamil,Tamil,எனது படிப்பை ஒழுங்காக நிர்வகிக்க உதவி தேவை.,I need help managing my studies.,KB001 | KB002,,KB002 | KB001 | KB004,KB002 | KB001,ONTOLOGY_FILTERED,1.1005917910079006
+T12,Tamil,Tamil,பல்கலைக்கழக விடுதி வசதி பற்றி யாரிடம் கேட்க வேண்டும்?,Who should I ask about university hostel facilities?,KB005,,KB005 | KB006 | KB004,KB005,ONTOLOGY_FILTERED,1.1552644170005806
+T13,Tamil,Tamil,தொழில் வழிகாட்டல் சேவையை எவ்வாறு பெறுவது?,How to access career guidance services?,KB007,,KB007,KB007,ONTOLOGY_FILTERED,1.102994665998267
+T14,Tamil,Tamil,பல்கலைக்கழக வருகைப் பதிவு விதிமுறைகளை எங்கே அறியலாம்?,Where can I find the university attendance regulations?,KB009,,KB009 | KB006 | KB005,KB009,ONTOLOGY_FILTERED,1.159480500005884
+T15,Tamil,Tamil,பகிடிவதை தொடர்பாக எவ்வாறு புகார் அளிப்பது?,How to lodge a complaint about harassment?,KB006,,KB006,KB006,ONTOLOGY_FILTERED,1.1299873749958351
+T16,Singlish,Singlish,Mata studies tika plan karaganna amarui.,I have difficulty planning my studies.,KB001 | KB002,,KB002 | KB001 | KB003,KB002 | KB001,ONTOLOGY_FILTERED,1.101950707990909
+T17,Singlish,Singlish,Mata scholarship ekak ganna information one.,I need information about a scholarship.,KB003,KB003 | KB005,KB003 | KB005 | KB001,KB003,ONTOLOGY_FILTERED,1.1022458329971414
+T18,Singlish,Singlish,Exam ekata padam karanna timetable ekak hadanne kohomada?,I need to know how to get an exam timetable.,KB002,,KB002 | KB009,KB002,ONTOLOGY_FILTERED,1.2176897919998737
+T19,Singlish,Singlish,Mata digatama stress ekak thiyenawa. Kawru hari ekka katha karanna one.,I’m really stressed about my exams. I need help with how to manage them.,KB004 | KB008,,KB002 | KB009,,ONTOLOGY_FILTERED,1.415315542006283
+T20,Singlish,Singlish,Campus ekata huru wenna amarui. Gedara mathak wenawa.,"I need help with my university studies, it’s very difficult.",KB004,KB005,KB004 | KB008 | KB001,KB004,ONTOLOGY_FILTERED,1.3016724170011003
+T21,English,English,How do I bake a chocolate cake?,How do I bake a chocolate cake?,,,,,SEMANTIC_FALLBACK,0.014816625000094064
+T22,Sinhala,Sinhala,මෝටර් රථයක එන්ජිම හදන්නේ කොහොමද?,How do I fix a car engine?,,,,,SEMANTIC_FALLBACK,1.1346824579959502
+T23,Tamil,Tamil,ஒரு தொலைக்காட்சியை எவ்வாறு பழுதுபார்ப்பது?,How to fix a television?,,,,,SEMANTIC_FALLBACK,1.0833277500059921
+T24,Singlish,Singlish,Mata phone eke battery eka maru karanna one.,I need help because my phone battery is draining.,,,,,SEMANTIC_FALLBACK,1.1935725829971489

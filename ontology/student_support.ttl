@@ -1,0 +1,212 @@
+@prefix savi: <https://savi.example/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+
+# Ontology classes
+
+savi:Student a owl:Class .
+
+savi:StudentConcern a owl:Class .
+
+savi:AcademicConcern a owl:Class ;
+    rdfs:subClassOf savi:StudentConcern .
+
+savi:WellbeingConcern a owl:Class ;
+    rdfs:subClassOf savi:StudentConcern .
+
+savi:SupportResource a owl:Class .
+
+savi:ReferralService a owl:Class .
+
+
+# Object properties
+
+savi:hasConcern a owl:ObjectProperty ;
+    rdfs:domain savi:Student ;
+    rdfs:range savi:StudentConcern .
+
+savi:supportedBy a owl:ObjectProperty ;
+    rdfs:domain savi:StudentConcern ;
+    rdfs:range savi:SupportResource .
+
+savi:requiresReferral a owl:ObjectProperty ;
+    rdfs:domain savi:StudentConcern ;
+    rdfs:range savi:ReferralService .
+
+
+# Datatype properties
+
+savi:alias a owl:DatatypeProperty ;
+    rdfs:range rdfs:Literal .
+
+savi:resourceId a owl:DatatypeProperty ;
+    rdfs:range rdfs:Literal .
+
+
+# Knowledge-base resources
+
+savi:KB001 a savi:SupportResource ;
+    savi:resourceId "KB001" .
+
+savi:KB002 a savi:SupportResource ;
+    savi:resourceId "KB002" .
+
+savi:KB003 a savi:SupportResource ;
+    savi:resourceId "KB003" .
+
+savi:KB004 a savi:SupportResource ;
+    savi:resourceId "KB004" .
+
+savi:KB005 a savi:SupportResource ;
+    savi:resourceId "KB005" .
+
+savi:KB006 a savi:SupportResource ;
+    savi:resourceId "KB006" .
+
+savi:KB007 a savi:SupportResource ;
+    savi:resourceId "KB007" .
+
+savi:KB008 a savi:SupportResource ;
+    savi:resourceId "KB008" .
+
+savi:KB009 a savi:SupportResource ;
+    savi:resourceId "KB009" .
+
+
+# Referral services
+
+savi:AcademicAdviser a savi:ReferralService ;
+    rdfs:label "Academic adviser or lecturer" .
+
+savi:Counsellor a savi:ReferralService ;
+    rdfs:label "Qualified university counsellor" .
+
+savi:WelfareOffice a savi:ReferralService ;
+    rdfs:label "Student welfare office" .
+
+savi:GrievanceOffice a savi:ReferralService ;
+    rdfs:label "Appropriate university grievance service" .
+
+savi:CareerOffice a savi:ReferralService ;
+    rdfs:label "Career guidance unit" .
+
+savi:FacultyOffice a savi:ReferralService ;
+    rdfs:label "Relevant faculty office" .
+
+
+# Academic support
+
+savi:AcademicDifficulty a savi:AcademicConcern ;
+    rdfs:label "Academic and learner support" ;
+    savi:alias "study", "studies", "study habits",
+        "academic difficulty", "assignments",
+        "පාඩම්", "අධ්‍යයන", "padam",
+        "karaganna", "படிக்க", "படிப்பு" ;
+    savi:supportedBy savi:KB001, savi:KB002 ;
+    savi:requiresReferral savi:AcademicAdviser .
+
+
+# Examination support
+
+savi:ExaminationStress a savi:AcademicConcern ;
+    rdfs:label "Examination preparation" ;
+    savi:alias "exam", "exams", "examination",
+        "examinations", "revision", "past papers",
+        "විභාග", "විභාගය", "vibhaga",
+        "exam ekata", "தேர்வு", "பரீட்சை" ;
+    savi:supportedBy savi:KB002 ;
+    savi:requiresReferral savi:AcademicAdviser .
+
+
+# Financial concerns
+
+savi:FinancialDifficulty a savi:StudentConcern ;
+    rdfs:label "Financial and scholarship support" ;
+    savi:alias "mahapola", "scholarship",
+        "bursary", "fees", "financial",
+        "මහපොළ", "ශිෂ්‍යත්ව", "මුදල්",
+        "salli", "பணம்", "உதவித்தொகை" ;
+    savi:supportedBy savi:KB003 ;
+    savi:requiresReferral savi:WelfareOffice .
+
+
+# Accommodation
+
+savi:AccommodationConcern a savi:StudentConcern ;
+    rdfs:label "Hostel and accommodation" ;
+    savi:alias "hostel", "accommodation", "boarding",
+        "නේවාසිකාගාර", "නේවාසික",
+        "hostel eka", "விடுதி" ;
+    savi:supportedBy savi:KB005 ;
+    savi:requiresReferral savi:WelfareOffice .
+
+
+# University adjustment
+
+savi:AdjustmentConcern a savi:WellbeingConcern ;
+    rdfs:label "University adjustment and loneliness" ;
+    savi:alias "lonely", "homesick", "first year",
+        "adjustment", "family pressure",
+        "තනිකම", "ගෙදර", "gedara",
+        "thanika", "தனிமை" ;
+    savi:supportedBy savi:KB004 ;
+    savi:requiresReferral savi:Counsellor .
+
+
+# Emotional wellbeing
+
+savi:WellbeingDifficulty a savi:WellbeingConcern ;
+    rdfs:label "Emotional wellbeing support" ;
+    savi:alias "stress", "anxiety", "sad",
+        "overwhelmed", "counselling",
+        "මානසික", "ආතතිය",
+        "stress ekak", "மன அழுத்தம்" ;
+    savi:supportedBy savi:KB008, savi:KB004 ;
+    savi:requiresReferral savi:Counsellor .
+
+
+# Campus safety
+
+savi:CampusSafety a savi:WellbeingConcern ;
+    rdfs:label "Ragging and campus safety" ;
+    savi:alias "ragging", "bullying",
+        "harassment", "intimidation",
+        "නවක වද", "හිරිහැර",
+        "rag karanawa", "துன்புறுத்தல்" ;
+    savi:supportedBy savi:KB006 ;
+    savi:requiresReferral savi:GrievanceOffice .
+
+
+# Career development
+
+savi:CareerConcern a savi:StudentConcern ;
+    rdfs:label "Career and internship support" ;
+    savi:alias "career", "job", "internship",
+        "employment", "interview", "cv",
+        "රැකියා", "රැකියාව",
+        "rakiya", "வேலை", "பயிற்சி" ;
+    savi:supportedBy savi:KB007 ;
+    savi:requiresReferral savi:CareerOffice .
+
+
+# University-specific regulations
+
+savi:AcademicRegulation a savi:AcademicConcern ;
+    rdfs:label "University academic regulations" ;
+    savi:alias "attendance", "gpa", "academic appeal",
+        "repeat examination", "repeat exam",
+        "පැමිණීම", "නැවත විභාගය",
+        "வருகை", "மீள் பரீட்சை" ;
+    savi:supportedBy savi:KB009 ;
+    savi:requiresReferral savi:FacultyOffice .
+
+# Extended wellbeing aliases
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "stressed" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "counsellor" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "counselor" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "counseling" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "emotional distress" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "mental wellbeing" .
+<https://savi.example/ontology#WellbeingDifficulty> <https://savi.example/ontology#alias> "mental well-being" .

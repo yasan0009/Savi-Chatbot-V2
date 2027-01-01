@@ -1,0 +1,4 @@
+Method,Top1_accuracy_pct,Hit_at_3_pct,Precision_pct,Recall_pct,Out_of_domain_rejection_pct
+Raw semantic,25.0,25.0,35.71,20.83,100.0
+Normalized semantic,90.0,90.0,47.73,87.5,100.0
+Ontology enhanced,90.0,90.0,100.0,87.5,100.0

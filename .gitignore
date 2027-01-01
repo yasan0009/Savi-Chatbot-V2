@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Local development tools
+.agents/
+.claude/
+.vscode/
+.idea/
+
+# Development backups
+backups/
+*_backup.py
+app_before_graph.py
+chatbot_v1.py
+chatbot_v2.py
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp

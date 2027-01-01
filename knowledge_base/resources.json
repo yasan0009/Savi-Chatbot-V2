@@ -1,0 +1,83 @@
+[
+  {
+    "id": "KB001",
+    "title": "Academic and learner support",
+    "category": "Academic",
+    "source": "Open University of Sri Lanka",
+    "url": "https://ou.ac.lk/learner-support-fhss/",
+    "scope": "OUSL institutional example",
+    "text": "The OUSL Learner Support Unit assists students in developing academic and organisational skills. Students experiencing academic difficulties should ask their lecturers, academic advisers or relevant learning support units for guidance."
+  },
+  {
+    "id": "KB002",
+    "title": "Examination preparation",
+    "category": "Examination",
+    "source": "Project-authored general study guidance",
+    "url": null,
+    "scope": "General educational guidance",
+    "text": "Prepare a realistic revision timetable, prioritise difficult topics, practise past papers, use active recall and take regular breaks. Ask your lecturer about the examination syllabus and assessment requirements."
+  },
+  {
+    "id": "KB003",
+    "title": "Mahapola and bursary support",
+    "category": "Financial",
+    "source": "University Grants Commission Sri Lanka",
+    "url": "https://www.ugc.ac.lk/downloads/admissions/Handbook_2025_26/student_handbook_english.pdf",
+    "scope": "UGC state-university context",
+    "text": "Financial assistance for eligible students includes Mahapola scholarships and government bursaries. Students should confirm current eligibility criteria, application deadlines and payment arrangements with their institution's student welfare office. Eligibility is not guaranteed for every student or institution."
+  },
+  {
+    "id": "KB004",
+    "title": "University adjustment and counselling",
+    "category": "Adjustment",
+    "source": "Eastern University Trincomalee Campus",
+    "url": "https://www.tc.esn.ac.lk/student-counselling-service/",
+    "scope": "Eastern University institutional example",
+    "text": "The Trincomalee Campus counselling service supports students facing academic, personal and social difficulties. Students experiencing loneliness, adjustment problems or family concerns can seek assistance through their own institution's appropriate counselling services."
+  },
+  {
+    "id": "KB005",
+    "title": "Hostel and accommodation support",
+    "category": "Welfare",
+    "source": "University of Sri Jayewardenepura",
+    "url": "https://welfare.sjp.ac.lk/",
+    "scope": "USJ institutional example",
+    "text": "The University of Sri Jayewardenepura Student Welfare Division manages accommodation and other student welfare arrangements. Students should contact their own university's welfare division to confirm hostel availability, application requirements and deadlines."
+  },
+  {
+    "id": "KB006",
+    "title": "Ragging and campus safety",
+    "category": "Safety",
+    "source": "University Grants Commission Sri Lanka",
+    "url": "https://eugc.ugc.ac.lk/complaint-portal/",
+    "scope": "UGC grievance reporting mechanism",
+    "text": "The UGC maintains an online reporting mechanism for ragging and sexual or gender-based violence. Students experiencing harassment should seek appropriate human support and confirm the reporting mechanism applicable to their institution. If in immediate danger, seek urgent assistance."
+  },
+  {
+    "id": "KB007",
+    "title": "Career development",
+    "category": "Career",
+    "source": "Open University of Sri Lanka",
+    "url": "https://ou.ac.lk/career-guidance-unit/",
+    "scope": "OUSL institutional example",
+    "text": "The OUSL Career Guidance Unit supports career planning, employability skills, industry engagement and opportunities to gain work experience. Students should check the career guidance services available at their own institution."
+  },
+  {
+    "id": "KB008",
+    "title": "Professional wellbeing support",
+    "category": "Wellbeing",
+    "source": "University of Peradeniya",
+    "url": "https://www.pdn.ac.lk/StudentSupportServices",
+    "scope": "University of Peradeniya institutional example",
+    "text": "The University of Peradeniya provides professional counselling and psychological support services. Students experiencing persistent emotional difficulties should seek qualified human support through their own university or an appropriate healthcare professional. A chatbot cannot replace professional assessment."
+  },
+  {
+    "id": "KB009",
+    "title": "University-specific academic regulations",
+    "category": "Academic",
+    "source": "Project-authored referral guidance",
+    "url": null,
+    "scope": "General guidance only",
+    "text": "Attendance requirements, GPA calculations, repeat examinations, academic appeals and assessment deadlines may vary between institutions and programmes. Consult the latest official programme handbook or relevant faculty office. Do not assume a universal numerical requirement."
+  }
+]
